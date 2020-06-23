@@ -21,9 +21,10 @@ If your previewer requires the file contents, start from the text or html exampl
 ### Running your Previewer
 Now that it's built (that was it), you just need to put the HTML and Javascript files where they can be served from a web address and register your new external tool with your Dataverse instance - see all the examples in the README of this repository.
 
-### A partial example - The [3D Heritage Online Presenter](3dhop.net)
-The [documentation for 3DHOP](http://3dhop.net/examples.php?id=0) describes the javascript files and HTML elements you need to run it. So: 
-* Add the scripts and css to your HTML (as in their documentation, and as in lines 77-87 of [their example](view-source:http://3dhop.net/index.php)
+### A partial example - The [3D Heritage Online Presenter](http://3dhop.net)
+The [documentation for 3DHOP](http://3dhop.net/howto.php) describes the javascript files and HTML elements you need to run it. So: 
+* Add the scripts and css to your HTML (as in their documentation, and as in lines 77-87 of [their example](
+http://3dhop.net/index.php) - view source in your browser to see the raw HTML with the css and scripts listed.
 * Add a line for your 3dhoppreviewer.js file
 * Change the title to 3D HOP Previewer
 * 3dhop expects a div of class '3dhop' and a \<canvas\> element as shown in their documentation (linked above) - add those inside your previewer div.
